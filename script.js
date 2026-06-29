@@ -854,7 +854,7 @@ function renderTaskPage() {
       <div class="card-header">
         <span class="card-title">送审材料列表</span>
       </div>
-      <div class="filter-bar">
+      <div class="filter-bar task-filter-bar">
         <input type="text" id="taskSearch" class="search-input" placeholder="搜索材料名称..." value="${taskFilters.search}">
         <select id="filterMaterialType" class="select-input">
           <option value="">全部材料类型</option>

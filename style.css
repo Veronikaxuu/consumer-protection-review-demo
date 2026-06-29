@@ -679,6 +679,29 @@ body.modal-open {
   color: var(--text-muted);
 }
 
+/* ===== Task Page Filter Bar ===== */
+.task-filter-bar {
+  margin: 4px 20px 16px;
+  padding: 16px 20px;
+  background: #eef6ff;
+  border-radius: 12px;
+  border-bottom: none;
+}
+
+.task-filter-bar .search-input,
+.task-filter-bar .select-input {
+  background: #fff;
+}
+
+.task-filter-bar .btn-default {
+  background: #fff;
+}
+
+.task-filter-bar .filter-result-hint {
+  color: #52677a;
+  font-weight: 500;
+}
+
 .table-actions {
   display: flex;
   align-items: center;
